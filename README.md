@@ -6,7 +6,7 @@ Course project for CS 4320 *Applied Machine Learning* (Utah State University, Fa
 2026) by Daniel Corbalán Carbonell and Alejandro Marín Palazón.
 
 > **Short on time?** [What we found](#what-we-found) is the summary, and the
-> [project page](https://faitsommes.github.io/CS4320-VibeCoding-WSP/) tells it with
+> [project page](https://faitsommes.github.io/weight-space-audit/) tells it with
 > interactive figures: you can pull a backdoor's trigger yourself and open any audit.
 > `python reproduce.py` regenerates every number with one command
 > ([how](#reproducing-the-results)). The
@@ -326,7 +326,7 @@ Three things to know:
 Where to go, depending on what you want:
 
 - **The short version, interactive:** the
-  [project page](https://faitsommes.github.io/CS4320-VibeCoding-WSP/). It is one file,
+  [project page](https://faitsommes.github.io/weight-space-audit/). It is one file,
   [docs/index.html](docs/index.html), so it also opens from a copy of the repository
   with a double click, with no server and no internet.
 - **The story with figures:** the three notebooks, in order.

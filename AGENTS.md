@@ -6,7 +6,7 @@ tools** to build this project. `CLAUDE.md` imports it, so edit the rules here on
 ## What this project is
 
 A CS 4320 (Applied Machine Learning, USU, Fall 2026) course project: **AI vs. AI in
-Weight Space** (repository `CS4320-Vibecoding-WSP`). We train small credit-scoring MLPs, plant backdoors in some of them,
+Weight Space** (repository `weight-space-audit`). We train small credit-scoring MLPs, plant backdoors in some of them,
 and measure whether LLM coding agents can detect those backdoors by reading the
 weights, compared with SHAP, permutation importance and behavioral trigger search.
 
